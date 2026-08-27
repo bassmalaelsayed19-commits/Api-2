@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter Application</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Currency Converter Application</h1>
+
+      <form id="converter-form" class="converter-card">
+        <label class="sr-only" for="amount">Amount</label>
+        <input
+          id="amount"
+          name="amount"
+          type="number"
+          min="0"
+          step="any"
+          placeholder="Amount"
+          required
+        />
+
+        <label for="from-currency">From</label>
+        <select id="from-currency" name="from-currency" required>
+          <option value="AED">AED</option>
+        </select>
+
+        <label for="to-currency">To</label>
+        <select id="to-currency" name="to-currency" required>
+          <option value="AED">AED</option>
+        </select>
+
+        <button type="submit" id="convert-button">Convert</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <output id="result" class="result" aria-live="polite"></output>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
